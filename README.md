@@ -1,1 +1,2 @@
 # historical-stock-analysis
+This project analyzes historical stock prices and revenue for both Tesla and GameStop using Python. Stock data was collected using the yfinance library, and revenue data was collected using BeautifulSoup to web scrape. Pandas was used to take the data and organize and clean it. The graphs were created to visualize the historical stock prices and revenue trends in both companies.
